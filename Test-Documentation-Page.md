@@ -1,1 +1,1 @@
-Welcome to the team_flappy_bird wiki!
+Welcome to the team_flappy_bird wiki! This page is to further explain our code & roadmap.
