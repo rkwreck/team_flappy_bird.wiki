@@ -1,7 +1,7 @@
-These wireframes were created to layout a website design so the team knows what they need to achieve as they're coding.
---------------------------------------------------------------------------------------------------------------------
+These wireframes were created to layout a website design so the team knows what they need to achieve as they're coding.> 
+
 **General Theme:** Retro gaming style, pixelated fonts, bright colors that match the Flappy Bird palette (sky blue, gold, etc.)
---------------------------------------------------------------------------------------------------------------------
+
 **Additional Comments & Ideas:**
 * Clouds vanta.js for the background 
 * Expand nav bars to the right w
