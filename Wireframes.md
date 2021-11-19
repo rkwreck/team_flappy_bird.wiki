@@ -8,12 +8,12 @@ Wireframes were used to layout a website design so the team knows what they need
 * Button transitions (maybe have them turn from yellow to red?)
 * Maybe have > appear to the side of a button when you hover over it to indicate selection
 
-## Home Page
+### Home Page
+![](file:///Users/deepakkhandelwal/Desktop/Screen%20Shot%202021-11-19%20at%208.13.22%20AM.png)
+### About Us
 
-## About Us
+### Player Name
 
-## Player Name
+### Our Purpose
 
-## Our Purpose
-
-## Game (general layout idea for all games) 
+### Game (general layout idea for all games) 
