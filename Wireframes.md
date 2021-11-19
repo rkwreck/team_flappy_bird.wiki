@@ -6,7 +6,7 @@ Wireframes were used to layout a website design so the team knows what they need
 * Clouds vanta.js for the background 
 * Expand nav bars to the right w
 * Button transitions (maybe have them turn from yellow to red?)
-* Maybe have > appear to the side of a button when you hover over it to indicate selection
+* Have > appear to the side of a button when you hover over it to indicate selection
 
 ### Home Page
 
