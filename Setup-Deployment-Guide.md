@@ -1,7 +1,36 @@
 Deployment is necessary so that our website is publicly accessible on the internet.
 # Preparing the Raspberrypi
 ### Requirements:
- - Raspberrypi 4 preferabbly
- - Heat sinks
- - 32 Gb SD card
- - 
+ - Raspberrypi 4 with power supply and heat sinks preferably
+ - 32 GB Micro SD card (16 GB worked for me tbh)
+ - MicroSD to SD card adapter OR MicroSD USB reader (basically needed so that computer can read and download stuff on the microSD card)
+ - Ethernet cable 
+ - Install [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) on your computer 
+### Setup:
+1. Place the MicroSD card into the card adapter and plug it into your computer (an open folder may pop up)
+2. Download and run [Raspberry Pi Image](https://www.raspberrypi.com/software/) (aka NOOBS) onto your MicroSD Card by selecting "Raspberry Pi OS" for the operating system and selecting your MicroSD card's folder for the storage when you run the Imager.
+3. To configure SSH and wifi: In the boot directory on the MicroSD card, create an empty folder and name it "ssh". Then create a file called "wpa_supplicant.conf". Open this file with text editor, paste in (Note: replace the words in quotation marks with your wifi's name and password):   
+country=US  
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev  
+network={  
+ssid="Enter_YOUR_NETWORK_NAME"  
+psk="Enter_YOUR_PASSWORD"  
+key_mgmt=WPA-PSK  
+}
+4. Plug in the MicroSD card into the raspberry pi
+5. Connect your computer to your raspberrypi using an ethernet cable
+>  - Once plugged in, go to "View Network Connections" in the control panel, right click the Wifi and click "Status", click "Properties", go to "Sharing" tab on the top, check the box "Allow other network users to connect through this computer's Internet connection", select the Ethernet that the raspberrypi is connected to in the dropdown menu, Press OK
+>  - Then right click the Ethernet and click "Status" --> "Properties", scroll through the menu until "Internet Protocol Version 4" and check it, if you click on its "Properties", a page should pop up with "Use the following IP address" checked. Restart your computer for changes to work.
+6. Enable SSH on raspberrypi
+>  - Open PuTTY and input the raspberrypi's ip address (found by using terminal command `ping raspberrypi`) as the host name, the port is 22, the connection type is SSH, then click "Open".
+>  - A terminal should open that wants a username and password. The default login for raspberrypi is username: "pi" and password: "raspberry".
+>  - Type the command `sudo raspi-config` and a menu should appear
+>  - Use arrow keys and enter to go select "Interfacing Options" --> "SSH" then select Yes to enable SSH.
+We're done setting up the Raspberry pi! (You can now unplug the ethernet cable, the raspberrypi will still be connected )
+# Configuring the Raspberry pi
+### Requirements:
+ - Finish the previous steps
+ - Install [VNC Viewer](https://www.realvnc.com/en/connect/download/viewer/raspberrypi/)
+### Configure:
+1. Open VNC Viewer, click "File" --> "New Connection", enter raspberrypi's ip address for the VNC Server and press OK, a desktop interface should appear
+2. Open the terminal 
