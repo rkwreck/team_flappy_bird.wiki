@@ -33,4 +33,8 @@ We're done setting up the Raspberry pi! (You can now unplug the ethernet cable, 
  - Install [VNC Viewer](https://www.realvnc.com/en/connect/download/viewer/raspberrypi/)
 ### Configure:
 1. Open VNC Viewer, click "File" --> "New Connection", enter raspberrypi's ip address for the VNC Server and press OK, a desktop interface should appear
-2. Open the terminal 
+2. Open the terminal and type in `sudo apt update` and `sudo apt upgrade` to setup java, then type `sudo apt install default-jre default-jdk maven` to install Java Runtime, Java Development Kit, and Maven.
+3. Then clone and run the repository: `cd` --> `git clone https://github.com/rkwreck/team_flappy_bird.git` --> `cd team_flappy_bird` --> `sudo mvn spring-boot:run`
+4. Your code should be running now. To test, click on the browser in the pi's desktop and type in "localhost:8080"
+5. Create a service that runs the repository forever on nginx
+>  - Create a new file with `sudo nano /etc/systemd/system/team_flappy_bird.service` and paste in the code
