@@ -37,4 +37,27 @@ We're done setting up the Raspberry pi! (You can now unplug the ethernet cable, 
 3. Then clone and run the repository: `cd` --> `git clone https://github.com/rkwreck/team_flappy_bird.git` --> `cd team_flappy_bird` --> `sudo mvn spring-boot:run`
 4. Your code should be running now. To test, click on the browser in the pi's desktop and type in "localhost:8080"
 5. Create a service that runs the repository forever on nginx
->  - Create a new file with `sudo nano /etc/systemd/system/team_flappy_bird.service` and paste in the code
+>  - Create a new file with `sudo nano /etc/systemd/system/team_flappy_bird.service` and paste in the code:  
+[Unit]  
+Description=Java  
+After=network.target  
+// linebreak  
+[Service]  
+User=ubuntu  
+Restart=always  
+ExecStart=mvn spring-boot:run  
+// line break  
+[Install]  
+WantedBy=multi-user.target  
+>  - Start and check the service with `sudo systemctl start team_flappy_bird` and `sudo systemctl status team_flappy_bird` and `sudo systemctl enable team_flappy_bird`
+>  - We then configure nginx with `sudo nano /etc/nginx/sites-available/team_flappy_bird` and paste in the code:  
+server {  
+    listen 80;  
+    server_name flappybird.cf;  
+    location / {  
+        proxy_pass http://localhost:8080;  
+    }  
+}  
+>  - test and finish configuration with `sudo ln -s /etc/nginx/sites-available/team_flappy_bird /etc/nginx/sites-enabled` then `sudo nginx -t` then `sudo systemctl restart nginx`
+# Connect to the internet
+1. Go to freenom.com
