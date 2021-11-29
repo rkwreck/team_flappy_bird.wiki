@@ -1,6 +1,6 @@
 **Deployment is necessary so that our website is publicly accessible on the internet. Our team will use raspberry pi to deploy our project.**
 
-# Updating our project
+## Updating our project
 ### Policy:
  - Deployment manager will update the website at least once a week (on Sunday), but usually every 3 days in order to keep up with commits
  - All branches will be directed to main repo, so only main repository will be deployed
@@ -9,8 +9,9 @@
 2. Rebuild java application
 3. Restart service file
   
+--------------------------------------------------------------------
 **In case deployment manager is unable to deploy, team members can follow these steps**
-# Preparing the Raspberrypi
+## Preparing the Raspberrypi
 ### Requirements:
  - Raspberrypi 4 with power supply and heat sinks preferably
  - 32 GB Micro SD card (16 GB worked for me tbh)
@@ -38,7 +39,8 @@ key_mgmt=WPA-PSK
 >  - Type the command `sudo raspi-config` and a menu should appear
 >  - Use arrow keys and enter to go select "Interfacing Options" --> "SSH" then select Yes to enable SSH.
 We're done setting up the Raspberry pi! (You can now unplug the ethernet cable, the raspberrypi will still be connected )
-# Configuring the Raspberry pi
+--------------------------------------------------------------------
+## Configuring the Raspberry pi
 ### Requirements:
  - Finish the previous steps
  - Install [VNC Viewer](https://www.realvnc.com/en/connect/download/viewer/raspberrypi/)
@@ -70,7 +72,8 @@ server {
     }  
 }  
 >  - test and finish configuration with `sudo ln -s /etc/nginx/sites-available/team_flappy_bird /etc/nginx/sites-enabled` then `sudo nginx -t` then `sudo systemctl restart nginx`
-# Connect to the internet
+--------------------------------------------------------------------
+## Connect to the internet
 1. Go to freenom.com and log in to account (credentials are shared)
 2. In the dropdown menu, click Services --> My Domains --> Manage Domain in the teamflappybird.cf row --> Manage Freenom DNS
 3. In the modify records table, change the IP address under target to match your public IP address, be sure to Save Changes
