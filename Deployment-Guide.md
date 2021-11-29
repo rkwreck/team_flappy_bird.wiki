@@ -1,4 +1,4 @@
-#### Deployment is necessary so that our website is publicly accessible on the internet. Our team will use raspberry pi to deploy our project.
+**Deployment is necessary so that our website is publicly accessible on the internet. Our team will use raspberry pi to deploy our project.**
 
 # Updating our project
 ### Policy:
@@ -8,8 +8,8 @@
 1. Pull from Github
 2. Rebuild java application
 3. Restart service file
-
-#### In case deployment manager is unable to deploy, team members can follow these steps
+  
+**In case deployment manager is unable to deploy, team members can follow these steps**
 # Preparing the Raspberrypi
 ### Requirements:
  - Raspberrypi 4 with power supply and heat sinks preferably
@@ -76,5 +76,5 @@ server {
 3. In the modify records table, change the IP address under target to match your public IP address, be sure to Save Changes
 4. In order to port forward, log into your router (oftentimes you can type your router's IP address into search and website will appear)
 5. Navigate to the port forwarding settings and add a new service called HTTP with port 80 for external and internal port, protocol with both TCP and UDP, and use your computer's private IP address. Do the same thing with SSH and VNC Viewer following the image below:
-![](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/portforward.png)
-#### The website should now be deployed! Note: the website doesn't work on your home wifi that you deployed on.
+![](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/portforward.png)  
+**The website should now be deployed! Note: the website doesn't work on your home wifi that you deployed on**
