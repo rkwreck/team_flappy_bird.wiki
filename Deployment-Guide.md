@@ -1,4 +1,15 @@
-Deployment is necessary so that our website is publicly accessible on the internet.
+#### Deployment is necessary so that our website is publicly accessible on the internet. Our team will use raspberry pi to deploy our project.
+
+# Updating our project
+### Policy:
+ - Deployment manager will update the website at least once a week, but usually every 3 days in order to keep up with commits
+ - All branches will be directed to main repo, so only main repository will be deployed
+### Steps:
+1. Pull from Github
+2. Rebuild java application
+3. Restart service file
+
+#### In case deployment manager is unable to deploy, team members can follow these steps
 # Preparing the Raspberrypi
 ### Requirements:
  - Raspberrypi 4 with power supply and heat sinks preferably
