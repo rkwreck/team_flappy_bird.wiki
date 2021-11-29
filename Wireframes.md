@@ -22,3 +22,7 @@ These wireframes were created to layout a website design so the team knows what 
 
 ### Game (general layout idea for all games) 
 ![](https://github.com/rkwreck/team_flappy_bird/blob/21ed243f4de4cf666e2764dd420a97cc563f5d3f/src/main/resources/static/images/general%20game%20design%20wireframe.png)
+
+--------------------------------------------------------------------------------------------------------------------
+## Brainwrite for games
+* 
