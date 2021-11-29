@@ -6,3 +6,5 @@ Welcome to the team_flappy_bird wiki!
 3. Use proper formatting for quotes
 4. If you are talking about something from your code or Git repository, please include images 
 5. Keep titles specific and concise. If the Wiki page is a BOF, please indicate the role and Tech Talk in the title of the page. 
+
+Please see the Wireframes Wiki Page as an example. 
