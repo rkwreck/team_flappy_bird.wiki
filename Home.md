@@ -7,4 +7,4 @@ Welcome to the team_flappy_bird wiki! Our created wiki pages will serve as detai
 4. If you are talking about something from your code or Git repository, please include images. Include links to other things if needed. 
 5. Keep titles specific and concise. If the Wiki page is a BOF, please indicate the role and Tech Talk in the title of the page. 
 
-Please see the Wireframes and Deployment Wiki Pages as an example. 
+Please see the Wireframes and Deployment Guide Wiki Pages as an example. 
