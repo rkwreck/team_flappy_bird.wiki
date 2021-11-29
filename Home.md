@@ -1,1 +1,8 @@
 Welcome to the team_flappy_bird wiki!
+
+## Theme for Wiki Pages
+1. Please use "-----" all the way across the page before creating a new header
+2. Use H2 for headers, H3 for subheaders, and simply bold font for sub-subheaders  
+3. Use proper formatting for quotes
+4. If you are talking about something from your code or Git repository, please include images 
+5. Keep titles specific and concise. If the Wiki page is a BOF, please indicate the role and Tech Talk in the title of the page. 
