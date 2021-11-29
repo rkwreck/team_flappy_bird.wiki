@@ -2,7 +2,7 @@
 
 # Updating our project
 ### Policy:
- - Deployment manager will update the website at least once a week, but usually every 3 days in order to keep up with commits
+ - Deployment manager will update the website at least once a week (on Sunday), but usually every 3 days in order to keep up with commits
  - All branches will be directed to main repo, so only main repository will be deployed
 ### Steps:
 1. Pull from Github
@@ -71,4 +71,10 @@ server {
 }  
 >  - test and finish configuration with `sudo ln -s /etc/nginx/sites-available/team_flappy_bird /etc/nginx/sites-enabled` then `sudo nginx -t` then `sudo systemctl restart nginx`
 # Connect to the internet
-1. Go to freenom.com
+1. Go to freenom.com and log in to account (credentials are shared)
+2. In the dropdown menu, click Services --> My Domains --> Manage Domain in the teamflappybird.cf row --> Manage Freenom DNS
+3. In the modify records table, change the IP address under target to match your public IP address, be sure to Save Changes
+4. In order to port forward, log into your router (oftentimes you can type your router's IP address into search and website will appear)
+5. Navigate to the port forwarding settings and add a new service called HTTP with port 80 for external and internal port, protocol with both TCP and UDP, and use your computer's private IP address. Do the same thing with SSH and VNC Viewer following the image below:
+![](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/portforward.png)
+#### The website should now be deployed! Note: the website doesn't work on your home wifi that you deployed on.
