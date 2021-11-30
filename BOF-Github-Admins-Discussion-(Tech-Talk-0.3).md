@@ -1,4 +1,4 @@
-**Complete before wednesday after thanksgiving break**
+**Complete before wednesday after thanksgiving break** [currently unfinished]
 -----------------------------------------------------------------------------------------
 These question need to be answered in WIKI for you Project.  BOF Github Admins policy document:
  
