@@ -26,22 +26,22 @@ These wireframes were created to layout a website design so the team knows what 
 --------------------------------------------------------------------------------------------------------------------
 ## Brainwrite for games
 
-1. Databases 
+1. LogIn 
 
 2. API 
 
-3. SMTP 
+3. SMTP - Email Subscription
 
 4. React.js 
 
-5. Linear Data Structures 
+5. Games
 
-6. Non Linear Data Structures
+6. Donation Button
 
-7. Hash Maps 
+7. Resources List for Learning 
 
-8. Graph Data Structures
+8. Themes - Flappy Bird + Swimmy Bird 
 
-9. Ajax, Fetch, Axios 
+9. Score Table 
 
-10. Jython
+10. Stats / Progress Table
