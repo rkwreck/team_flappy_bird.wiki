@@ -25,6 +25,7 @@ These wireframes were created to layout a website design so the team knows what 
 
 --------------------------------------------------------------------------------------------------------------------
 ## Brainwrite
+
 Our layout is a retro design because Flappy Bird is a retro game and that's the theme of our team. Since it's a requirement to have two themese for our website, we'll be having the first theme as a normal Flappy Bird theme which is the general background of the video game, and the second theme will be an underwater version which we call "Swimmy Bird." However, we might replace the bird with a fish. While we currently don't have all the game ideas in mind, we did plan a game that helps users train to become doctors, since the goal of our project is to motivate users to learn computer science as it can help them solve real-world problems. In this game, a patient is diagnosed with certain symptoms, and based on knowledge of biology and human body systems, the player would have to correctly identify which particular disease the patient has and find the appropriate solutions for curing or treatment.
 --------------------------------------------------------------------------------------------------------------------
 ## Technical Key Ideas
