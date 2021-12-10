@@ -6,9 +6,13 @@ Here are image previews of our home page, as well as the general directory for t
 ![](https://github.com/rkwreck/team_flappy_bird/blob/master/src/main/resources/static/images/about_us_general_directory_image.png)
 
 ### Rini's Individual Home Page
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/src/main/resources/static/images/rini_about_us_image.png)
 
 ### Chenxin's Individual Home Page:
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/src/main/resources/static/images/chenxin_about_us_image.png)
 
 ### Adi's Individual Home Page:
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/src/main/resources/static/images/adi_about_us_image.png)
 
 ### Prisha's Individual Home Page:
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/src/main/resources/static/images/prisha_about_us_image.png)
