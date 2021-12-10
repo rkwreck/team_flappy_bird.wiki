@@ -1,4 +1,4 @@
-Welcome to the team_flappy_bird wiki! Our created wiki pages will serve as detailed documentation for our work. 
+Welcome to the team_flappy_bird wiki! Our created wiki pages will serve as detailed documentation for our work. Please click the different links in the right sidebar to check out tangibles and descriptions of our code and website. 
 
 ## Theme for Wiki Pages
 1. Please use "-----" all the way across the page before creating a new header
