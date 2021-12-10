@@ -3,6 +3,7 @@ Each individual home page is a short description of us, consisting of our names,
 Here are image previews of our home page, as well as the general directory for the about us pages:
 
 ### General Directory
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/src/main/resources/static/images/about_us_general_directory_image.png)
 
 ### Rini's Individual Home Page
 
