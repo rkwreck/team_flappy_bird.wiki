@@ -2,8 +2,13 @@
 
 ## Updating our project
 ### Policy:
- - Deployment manager will update the website at least once a week (on Sunday), but usually every 3 days in order to keep up with commits
+**Deployment manager will update the website at least once a week (on Sunday), but usually every 3 days in order to keep up with commits**
  - All branches will be directed to main repo, so only main repository will be deployed
+
+| Date | 12/9 | 12/13 | 12/16 | 1/3 | 1/6 |
+| ---- | ---- | ----- | ----- | --- | --- |
+| Done? | [x] | [ ] | [ ] | [ ] | [ ] |
+
 ### Steps:
 1. Pull from Github
 2. Rebuild java application
