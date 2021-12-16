@@ -1,0 +1,1 @@
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/src/main/resources/static/images/welcome_page_runtime.png)
