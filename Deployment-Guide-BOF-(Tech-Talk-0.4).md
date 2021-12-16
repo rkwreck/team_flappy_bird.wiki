@@ -87,3 +87,7 @@ server {
 5. Navigate to the port forwarding settings and add a new service called HTTP with port 80 for external and internal port, protocol with both TCP and UDP, and use your computer's private IP address. Do the same thing with SSH and VNC Viewer following the image below:
 ![](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/portforward.png)  
 **The website should now be deployed! Note: the website doesn't work on your home wifi that you deployed on**
+
+-------------------------------------------------------------------------------------------------------------------------------
+### Deployment Tangible
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/src/main/resources/static/images/https_deployment_proof.png)
