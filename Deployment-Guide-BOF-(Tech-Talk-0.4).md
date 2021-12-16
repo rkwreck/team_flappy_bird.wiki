@@ -7,12 +7,12 @@
 
 | Date | 12/9 | 12/13 | 12/16 | 1/3 | 1/6 |
 | ---- | ---- | ----- | ----- | --- | --- |
-| Done? | [x] | [ ] | [ ] | [ ] | [ ] |
+| Done? | [x] | [x] | [x] | [ ] | [ ] |
 
 ### Steps:
-1. Pull from Github
-2. Rebuild java application
-3. Restart service file
+1. Cd into team_flappy_bird then pull from Github using command `git pull` 
+2. Rebuild java application using command `./mvnw package` then restart and enable systemctl
+3. Restart service file using `sudo systemctl  restart nginx`
   
 --------------------------------------------------------------------
 **In case deployment manager is unable to deploy, team members can follow these steps**
