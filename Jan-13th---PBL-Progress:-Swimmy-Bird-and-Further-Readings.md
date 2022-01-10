@@ -1,0 +1,9 @@
+_Last updated on January 10th, 2022._
+
+----------------------------------------------------------------------------------------------------------------------------------------------
+This week, we made progress on our contrasting theme, Swimmy Bird. We built the background using transparent images, pixel-adding programs, and Google slides to put together all the elements. This is our implementation of a dark mode. 
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/src/main/resources/static/images/swimmy_bird_background.png)
+
+----------------------------------------------------------------------------------------------------------------------------------------------
+Since our project is focused on educating people, we provide supplemental readings and sources that relate to the games that our users play. To make these sources easy to find, we made a page to organize all the sources by topic. 
+**[INSERT IMAGE]**
