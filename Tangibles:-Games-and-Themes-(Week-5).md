@@ -11,3 +11,7 @@ Currently, the backend code is complete and runs in IntelliJ's terminal. The nex
 ![](https://github.com/rkwreck/team_flappy_bird/blob/master/src/main/resources/static/images/physicsTangible_Three.png)
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
+## Swimmy Bird Theme
+This is the background we made through Google Slides: 
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/src/main/resources/static/images/swimmy_bird_background.png) 
+Here is our implementation of it on our website, accessible by clicking our "Dark Mode" button on the website:
