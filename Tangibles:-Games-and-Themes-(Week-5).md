@@ -1,6 +1,6 @@
 _Last updated January 13th, 2022._
 
-This week, we made progress on the Physics Trivia game. We also used SCSS and Bootstrap to make a second theme for our page, Swimmy Bird. In addition, we created a CRUD database, worked on the async operation, and customized our Github using Jekyll. The links to this work is in TIMEBOX WEEK 5 under the READ.Me (link [here](https://github.com/rkwreck/team_flappy_bird#week-5-timebox-frq-5--theme)]. 
+This week, we made progress on the Physics Trivia game. We also used SCSS and Bootstrap to make a second theme for our page, Swimmy Bird. In addition, we created a CRUD database, worked on the async operation, and customized our Github using Jekyll. The links to this work is in TIMEBOX WEEK 5 under the READ.Me (link [here](https://github.com/rkwreck/team_flappy_bird#week-5-timebox-frq-5--theme)). 
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
 ## Physics Game Tangibles: Code 
