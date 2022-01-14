@@ -19,3 +19,9 @@ This is the skeleton frontend view for one the source pages:
 
 This is the skeleton backend code for the source pages: 
 ![](https://github.com/rkwreck/team_flappy_bird/blob/master/src/main/resources/static/images/source_skeleton_%20code_tangible.png)
+
+----------------------------------------------------------------------------------------------------------------------------------------------
+
+We began working with Jekyll to customize our GitHub. The next step is to add our timeboxes and display it on our website. Link [here](https://rkwreck.github.io/team_flappy_bird/). Here is what it currently looks like: 
+
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/src/main/resources/static/images/jekyll_progress_tangible.png)
