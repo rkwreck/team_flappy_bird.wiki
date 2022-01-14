@@ -25,3 +25,11 @@ This is the skeleton backend code for the source pages:
 We began working with Jekyll to customize our GitHub. The next step is to add our timeboxes and display it on our website. Link [here](https://rkwreck.github.io/team_flappy_bird/). Here is what it currently looks like: 
 
 ![](https://github.com/rkwreck/team_flappy_bird/blob/master/src/main/resources/static/images/jekyll_progress_tangible.png)
+
+----------------------------------------------------------------------------------------------------------------------------------------------
+## Physics Game Tangibles: Code 
+Currently, the backend code is complete and runs in IntelliJ's terminal. The next step is to connect it to the frontend code. Here are screenshots of some of the backend code:
+
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/src/main/resources/static/images/physicsTangible_One.png)
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/src/main/resources/static/images/physicsTangible_Two.png)
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/src/main/resources/static/images/physicsTangible_Three.png)
