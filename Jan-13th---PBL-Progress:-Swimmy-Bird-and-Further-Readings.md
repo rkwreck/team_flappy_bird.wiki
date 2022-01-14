@@ -7,4 +7,12 @@ This week, we made progress on our contrasting theme, Swimmy Bird. We built the 
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
 Since our project is focused on educating people, we provide supplemental readings and sources that relate to the games that our users play. To make these sources easy to find, we made a page to organize all the sources by topic. 
-**[INSERT IMAGE]**
+
+This is the general learn page: 
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/src/main/resources/static/images/learn_more_tangible.png)
+
+This is the skeleton frontend view for one the source pages:
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/src/main/resources/static/images/medical_sources_tangible.png)
+
+This is the skeleton backend code for the source pages: 
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/src/main/resources/static/images/source_skeleton_%20code_tangible.png)
