@@ -20,7 +20,7 @@ This is the central learn page (aka the learn directory):
 This is the skeleton frontend view for one the source pages:
 ![](https://github.com/rkwreck/team_flappy_bird/blob/master/src/main/resources/static/images/medical_sources_tangible.png)
 
-This is the skeleton backend code for the source pages: 
+This is the skeleton backend code for an individual source page (aka a topic-focused source page): 
 ![](https://github.com/rkwreck/team_flappy_bird/blob/master/src/main/resources/static/images/source_skeleton_%20code_tangible.png)
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
