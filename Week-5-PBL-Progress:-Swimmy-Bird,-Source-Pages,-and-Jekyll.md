@@ -14,7 +14,7 @@ Swimmy Bird can be accessed by pressing this button on the nav bar:
 
 Since our project is focused on educating people, we provide supplemental readings and sources that relate to the games that our users play. To make these sources easy to find, we made a page to organize all the sources by topic. 
 
-This is the general learn page: 
+This is the central learn page (aka the learn directory): 
 ![](https://github.com/rkwreck/team_flappy_bird/blob/master/src/main/resources/static/images/learn_more_tangible.png)
 
 This is the skeleton frontend view for one the source pages:
