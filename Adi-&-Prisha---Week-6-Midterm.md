@@ -23,7 +23,7 @@
 
 
 ### Math class, specifically Random usage (Prisha)
-
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/Math.random.jpg?raw=true)
 
 
 ### Compound Boolean Expression
