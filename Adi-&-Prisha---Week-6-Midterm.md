@@ -19,7 +19,7 @@
 
 
 ### Concatenation, rules on mixed type Concatenation (Prisha)
-
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/Concatenation.jpg?raw=true)
 
 
 ### Math class, specifically Random usage (Prisha)
@@ -118,7 +118,7 @@ nested loops
 
 ### Abstract Class, Abstract Method
 
-![](https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/Screen%20Shot%202022-01-20%20at%202.20.13%20PM.png?raw=true)
+
 
 ### Object superclass methods: toString(), compare(), clone() (Prisha)
 
