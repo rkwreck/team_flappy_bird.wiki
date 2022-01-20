@@ -65,7 +65,7 @@ nested loops
 
 
 ### Big O notation (Hash map, Binary Search, Single loop, Nested Loop) (Prisha)
-https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/Big%20O%20Notation%20(Hash%20Map).jpg?raw=true
+![]https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/Big%20O%20Notation%20(Hash%20Map).jpg?raw=true
 
 
 ### Creating a Class, describe Naming Conventions (Prisha)
