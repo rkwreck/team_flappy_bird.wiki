@@ -9,125 +9,125 @@
 # Terms to Know: 
 
 
-Casting, specifically for Division (Prisha)
+### Casting, specifically for Division (Prisha)
 
 
-Casting, specifically for Truncating or Rounding (Prisha)
+### Casting, specifically for Truncating or Rounding (Prisha)
 
 
-Wrapper Classes, why wrap int, double
+### Wrapper Classes, why wrap int, double
 
 
-Concatenation, rules on mixed type Concatenation (Prisha)
-
-
-
-Math class, specifically Random usage (Prisha)
+### Concatenation, rules on mixed type Concatenation (Prisha)
 
 
 
-Compound Boolean Expression
+### Math class, specifically Random usage (Prisha)
 
 
 
-Truth Tables
+### Compound Boolean Expression
 
 
 
-De Morgan's Law
+### Truth Tables
 
 
 
-Comparing Numbers (Prisha)
+### De Morgan's Law
 
 
 
-Comparing Strings
+### Comparing Numbers (Prisha)
 
 
 
-Comparing Objects (Prisha)
+### Comparing Strings
 
 
 
-for loop, enhanced for loop (Prisha)
+### Comparing Objects (Prisha)
 
 
 
-while loop versus do while loop
+### for loop, enhanced for loop (Prisha)
 
 
 
-nested loops 
+### while loop versus do while loop
+
+
+
+### nested loops 
 
 ![](https://github.com/rkwreck/team_flappy_bird/blob/master/Screen%20Shot%202022-01-20%20at%202.07.28%20PM.png?raw=true)
 
 
 
-Big O notation (Hash map, Binary Search, Single loop, Nested Loop) (Prisha)
+### Big O notation (Hash map, Binary Search, Single loop, Nested Loop) (Prisha)
 
 
 
-Creating a Class, describe Naming Conventions (Prisha)
+### Creating a Class, describe Naming Conventions (Prisha)
 
 
 
-Constructor, describe why there is no return (Prisha)
+### Constructor, describe why there is no return (Prisha)
 
 
 
-Accessor methods, relationship to getter
+### Accessor methods, relationship to getter
 
 
 
-Mutator methods, relationship to setter, describe void return type
+### Mutator methods, relationship to setter, describe void return type
 
 
 
-Static variables, Class variables 
+### Static variables, Class variables 
 
 
 
-Static methods, Class methods (Prisha)
+### Static methods, Class methods (Prisha)
 
 
 
-this Keyword (Prisha)
+### this Keyword (Prisha)
 
 
 
-main method, tester methods (Prisha)
+### main method, tester methods (Prisha)
 
 
 
-Inheritance, extends (Prisha)
+### Inheritance, extends (Prisha)
 
 
 
-Subclass constructor, super Keyword
+### Subclass constructor, super Keyword
 
 
 
-Overloading a method, same name different parameters
+### Overloading a method, same name different parameters
 
 
 
-Overriding a method, same signature of a method
+### Overriding a method, same signature of a method
 
 
 
-Abstract Class, Abstract Method
+### Abstract Class, Abstract Method
 
 
 
-Object superclass methods: toString(), compare(), clone() (Prisha)
+### Object superclass methods: toString(), compare(), clone() (Prisha)
 
 
 
-Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
+### Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
 
 
 
-Polymorphism: any of overloading, overriding, late binding (Prisha)
+### Polymorphism: any of overloading, overriding, late binding (Prisha)
 
 
