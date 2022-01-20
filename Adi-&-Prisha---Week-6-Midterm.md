@@ -1,12 +1,12 @@
-FRQ List 
+# FRQ List 
 
-FRQ6 
-FRQ5 
-FRQ4 
-FRQ3 
-FRQ2 
+## FRQ6 
+## FRQ5 
+## FRQ4 
+## FRQ3 
+## FRQ2 
 
-Terms to Know: 
+# Terms to Know: 
 
 
 Casting, specifically for Division
