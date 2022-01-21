@@ -47,7 +47,7 @@
 
 
 ### Comparing Objects (Prisha)
-
+![](https://github.com/rkwreck/team_flappy_bird/raw/master/Adi-PrishaMidtermImgs/String%20Comparison.jpg?raw=true)
 
 
 ### for loop, enhanced for loop (Prisha)
