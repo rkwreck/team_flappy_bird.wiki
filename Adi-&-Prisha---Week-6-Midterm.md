@@ -97,7 +97,7 @@
 
 
 ### main method, tester methods (Prisha)
-
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/Main%20Tester%20Method.jpg?raw=true)
 
 
 ### Inheritance, extends (Prisha)
