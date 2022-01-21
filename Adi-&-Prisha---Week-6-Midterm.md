@@ -38,11 +38,11 @@
 
 
 
-### Comparing Numbers (Prisha)
+### Comparing Numbers
 
 
 
-### Comparing Strings
+### Comparing Strings (Prisha)
 
 
 
