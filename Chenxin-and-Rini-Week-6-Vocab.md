@@ -44,13 +44,17 @@ Truth Tables
 
 # Comparing Datatypes and Objects
 
-![image](https://user-images.githubusercontent.com/55467785/150444681-850063dc-1ade-440f-b0f9-0625453ae5ea.png)
+![image](https://user-images.githubusercontent.com/55467785/150475180-97bee9c4-4502-42de-afd1-31a0e585bbb8.png)
 
 # Advanced loops
 
 ![image](https://user-images.githubusercontent.com/55467785/150444911-56208176-e761-4c91-8a09-9960ba4a807d.png)
 
 ![image](https://user-images.githubusercontent.com/55467785/150444957-fe14aacd-def1-4900-a6df-18a2404b3df9.png)
+
+Do-while loops are different from while loops because the condition is at the end of the loop
+
+![image](https://user-images.githubusercontent.com/55467785/150475345-9ec561ef-9f63-43cb-87fb-fa3b2290ef22.png)
 
 # Big O Notation
 
@@ -64,7 +68,7 @@ Truth Tables
 
 # Inheritance 
 
-![image](https://user-images.githubusercontent.com/55467785/150473349-bed1e50a-981a-42d2-85f0-48980bb84550.png)
+![image](https://user-images.githubusercontent.com/55467785/150476272-90f4455b-19ed-4b57-a00b-33250096f0c9.png)
 
 # Object superclass methods
 
@@ -74,4 +78,10 @@ Truth Tables
 
 ![image](https://user-images.githubusercontent.com/55467785/150474546-2c91508e-bf8f-49de-8a9c-cf2a9943c32f.png)
 
-# Polymorphism
+# Late binding (polymorphism)
+
+![image](https://user-images.githubusercontent.com/55467785/150476591-94c96679-c6ba-4e82-9968-50e33c839afe.png)
+
+![image](https://user-images.githubusercontent.com/55467785/150476643-b9a848d9-e1fa-4bb4-b10a-27cefa9aca04.png)
+
+Late binding is when object type is determined at run time, not compile time
