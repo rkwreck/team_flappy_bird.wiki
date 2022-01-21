@@ -58,6 +58,14 @@ Do-while loops are different from while loops because the condition is at the en
 
 # Big O Notation
 
+Single loop has O(n):
+
+![image](https://user-images.githubusercontent.com/55467785/150478144-7a727418-08ce-4dc8-8038-6ac64b23e82d.png)
+
+Nested Loop has O(n^2):
+
+![image](https://user-images.githubusercontent.com/55467785/150477490-0821ef88-133b-4d89-a6a5-a948bc4fa0ff.png)
+
 # Creating a class
 
 ![image](https://user-images.githubusercontent.com/55467785/150445409-d1ba6bac-33c8-4e68-98a4-b63e09676cb1.png)
