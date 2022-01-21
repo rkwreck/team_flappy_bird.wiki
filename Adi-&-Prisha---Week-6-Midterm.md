@@ -43,7 +43,7 @@
 
 
 ### Comparing Strings (Prisha)
-
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/String%20Comparison.jpg?raw=true)
 
 
 ### Comparing Objects (Prisha)
