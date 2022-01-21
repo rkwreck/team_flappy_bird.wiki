@@ -71,7 +71,7 @@
 
 
 ### Constructor, describe why there is no return (Prisha)
-
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/Constructor.jpg?raw=true)
 
 
 ### Accessor methods, relationship to getter
