@@ -1,4 +1,5 @@
 # Casting
+(for division; truncating or rounding) 
 
 ![image](https://user-images.githubusercontent.com/55467785/150442473-919aebdf-f58b-4039-acb4-f03183dcd534.png)
 
