@@ -44,3 +44,18 @@ Truth Tables
 
 # Comparing Datatypes and Objects
 
+![image](https://user-images.githubusercontent.com/55467785/150444681-850063dc-1ade-440f-b0f9-0625453ae5ea.png)
+
+# Advanced loops
+
+![image](https://user-images.githubusercontent.com/55467785/150444911-56208176-e761-4c91-8a09-9960ba4a807d.png)
+
+![image](https://user-images.githubusercontent.com/55467785/150444957-fe14aacd-def1-4900-a6df-18a2404b3df9.png)
+
+# Big O Notation
+
+# Creating a class
+
+![image](https://user-images.githubusercontent.com/55467785/150445409-d1ba6bac-33c8-4e68-98a4-b63e09676cb1.png)
+
+# Static keyword
