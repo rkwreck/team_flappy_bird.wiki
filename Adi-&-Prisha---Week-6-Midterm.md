@@ -51,7 +51,7 @@
 
 
 ### for loop, enhanced for loop (Prisha)
-
+![](https://github.com/rkwreck/team_flappy_bird/raw/master/Adi-PrishaMidtermImgs/String%20Comparison.jpg?raw=true)
 
 
 ### while loop versus do while loop
@@ -91,7 +91,7 @@
 
 
 ### this Keyword (Prisha)
-
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/thiskeyword.jpg?raw=true)
 
 
 ### main method, tester methods (Prisha)
@@ -99,7 +99,7 @@
 
 
 ### Inheritance, extends (Prisha)
-
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/InheritanceExtends.jpg?raw=true)
 
 
 ### Subclass constructor, super Keyword
