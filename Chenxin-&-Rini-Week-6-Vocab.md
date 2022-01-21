@@ -93,3 +93,6 @@ Nested Loop has O(n^2):
 ![image](https://user-images.githubusercontent.com/55467785/150476643-b9a848d9-e1fa-4bb4-b10a-27cefa9aca04.png)
 
 Late binding is when object type is determined at run time, not compile time
+
+
+# Complete list of terms [here](https://github.com/nighthawkcoders/nighthawk_csa/wiki/Tri-2:-Tech-Talk-6-FRQs-and-Vocab). 
