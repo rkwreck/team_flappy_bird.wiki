@@ -59,3 +59,7 @@ Truth Tables
 ![image](https://user-images.githubusercontent.com/55467785/150445409-d1ba6bac-33c8-4e68-98a4-b63e09676cb1.png)
 
 # Static keyword
+
+# Inheritance 
+
+# Polymorphism
