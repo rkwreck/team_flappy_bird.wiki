@@ -87,7 +87,7 @@
 
 
 ### Static methods, Class methods (Prisha)
-
+![](https://github.com/rkwreck/team_flappy_bird/raw/master/Adi-PrishaMidtermImgs/CreateClass.jpg?raw=true)
 
 
 ### this Keyword (Prisha)
