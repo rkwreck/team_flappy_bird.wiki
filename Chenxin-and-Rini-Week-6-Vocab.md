@@ -58,8 +58,20 @@ Truth Tables
 
 ![image](https://user-images.githubusercontent.com/55467785/150445409-d1ba6bac-33c8-4e68-98a4-b63e09676cb1.png)
 
-# Static keyword
+# Static and this keyword
+
+![image](https://user-images.githubusercontent.com/55467785/150472105-29866644-66ae-4088-8140-9050999e2e8e.png)
 
 # Inheritance 
+
+![image](https://user-images.githubusercontent.com/55467785/150473349-bed1e50a-981a-42d2-85f0-48980bb84550.png)
+
+# Object superclass methods
+
+![image](https://user-images.githubusercontent.com/55467785/150474366-bae63c0b-ce67-4d5b-bef6-ad2593cacaad.png)
+
+![image](https://user-images.githubusercontent.com/55467785/150474219-d84ac41b-cc81-49d9-bf59-f9b30afc55f5.png)
+
+![image](https://user-images.githubusercontent.com/55467785/150474546-2c91508e-bf8f-49de-8a9c-cf2a9943c32f.png)
 
 # Polymorphism
