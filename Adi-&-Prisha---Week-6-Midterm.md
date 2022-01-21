@@ -69,7 +69,7 @@
 
 
 ### Creating a Class, describe Naming Conventions (Prisha)
-
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/CreateClass.jpg?raw=true)
 
 
 ### Constructor, describe why there is no return (Prisha)
