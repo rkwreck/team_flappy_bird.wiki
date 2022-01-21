@@ -1,5 +1,46 @@
 # Casting
-![image](https://user-images.githubusercontent.com/55467785/150441885-a5ecc31a-7cab-4f97-87f6-f4251a3920e8.png)
+
+![image](https://user-images.githubusercontent.com/55467785/150442473-919aebdf-f58b-4039-acb4-f03183dcd534.png)
+
 ![image](https://user-images.githubusercontent.com/55467785/150442002-ef344089-d9b0-4c15-b569-dab27868e277.png)
 
-type casting int to double for division
+Typecasting int to double for division
+
+Typecasting double to int truncates the double:  ---->![image](https://user-images.githubusercontent.com/55467785/150442290-67ec0d14-7ca3-4314-929b-7ea6504fc78a.png)
+
+# Wrapper Classes
+
+![image](https://user-images.githubusercontent.com/55467785/150442621-ec9a7730-f4d6-4f44-98b0-5cc3f9420a19.png)
+
+![image](https://user-images.githubusercontent.com/55467785/150442681-3cddcae2-87a7-488e-8f0d-0337b05a0ec5.png)
+
+We can wrap primitive data types to use them in Arraylists
+
+# Concatenation
+
+![image](https://user-images.githubusercontent.com/55467785/150443068-2b798ac1-2943-4701-81b4-37f9ca5a120d.png)
+
+Concatenate two strings together using "+"
+
+![image](https://user-images.githubusercontent.com/55467785/150443167-1818b0d2-9ec1-4e71-982e-d5e65a11ab81.png)
+
+Can also concatenate strings with int
+
+# Math class
+
+![image](https://user-images.githubusercontent.com/55467785/150443268-fd579c07-f856-41ef-b3de-80a881b9cbd3.png)
+
+![image](https://user-images.githubusercontent.com/55467785/150443462-20b592fc-d025-4424-bc22-473f143f6a5d.png)
+
+# Compound Booleans
+
+![image](https://user-images.githubusercontent.com/55467785/150443660-41f1de3a-fc53-411e-b082-cf29ea909d15.png)
+
+De Morgan's Law: ----> ![image](https://user-images.githubusercontent.com/55467785/150443789-f3f3a43a-7848-4621-8fb4-0abebc747382.png)
+
+Truth Tables
+
+![image](https://user-images.githubusercontent.com/55467785/150444037-12ade621-c1f9-4276-8af6-929abd000c0b.png) ![image](https://user-images.githubusercontent.com/55467785/150444004-d8bc187c-f83b-4662-b16a-b4c347aa0665.png)
+
+# Comparing Datatypes and Objects
+
