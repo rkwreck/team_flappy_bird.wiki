@@ -119,7 +119,7 @@
 
 
 ### Object superclass methods: toString(), compare(), clone() (Prisha)
-[](https://github.com/rkwreck/team_flappy_bird/raw/master/Adi-PrishaMidtermImgs/String%20Comparison.jpg?raw=true)
+![](https://github.com/rkwreck/team_flappy_bird/raw/master/Adi-PrishaMidtermImgs/String%20Comparison.jpg?raw=true)
 
 
 ### Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
