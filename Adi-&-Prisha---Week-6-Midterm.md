@@ -127,5 +127,6 @@
 
 
 ### Polymorphism: any of overloading, overriding, late binding (Prisha)
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/Polymorphism.jpg?raw=true)
 
 
