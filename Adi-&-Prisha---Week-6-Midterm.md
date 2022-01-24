@@ -111,7 +111,7 @@
 
 
 ### Overriding a method, same signature of a method
-
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/Screen%20Shot%202022-01-24%20at%208.39.26%20AM.png?raw=true)
 
 
 ### Abstract Class, Abstract Method
