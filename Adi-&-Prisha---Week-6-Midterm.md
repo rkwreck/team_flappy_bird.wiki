@@ -10,7 +10,7 @@
 
 
 ### Casting, specifically for Division (Prisha)
-![](https://github.com/rkwreck/team_flappy_bird/raw/master/Adi-PrishaMidtermImgs/Math.random.jpg?raw=true)
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/CastingDivision.jpg?raw=true)
 
 ### Casting, specifically for Truncating or Rounding (Prisha)
 ![](https://github.com/rkwreck/team_flappy_bird/raw/master/Adi-PrishaMidtermImgs/Math.random.jpg?raw=true)
