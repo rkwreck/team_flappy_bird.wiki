@@ -17,7 +17,7 @@
 
 ### Wrapper Classes, why wrap int, double
 
-![](https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/Screen%20Shot%202022-01-24%20at%208.53.47%20AM.png?raw=true)
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/Screen%20Shot%202022-01-24%20at%208.49.09%20AM.png?raw=true)
 
 ### Concatenation, rules on mixed type Concatenation (Prisha)
 ![](https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/Concatenation.jpg?raw=true)
@@ -41,7 +41,7 @@
 
 ### Comparing Numbers
 
-
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/Screen%20Shot%202022-01-24%20at%208.53.25%20AM.png?raw=true)
 
 ### Comparing Strings (Prisha)
 ![](https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/String%20Comparison.jpg?raw=true)
