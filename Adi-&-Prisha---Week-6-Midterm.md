@@ -36,7 +36,7 @@
 
 ### De Morgan's Law
 
-
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/Screen%20Shot%202022-01-24%20at%208.33.26%20AM.png?raw=true)
 
 ### Comparing Numbers
 
