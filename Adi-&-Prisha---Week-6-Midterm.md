@@ -99,7 +99,7 @@
 
 
 ### Inheritance, extends (Prisha)
-![](https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/InheritanceExtends.jpg?raw=true)
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/Polymorphism.jpg?raw=true)
 
 
 ### Subclass constructor, super Keyword
