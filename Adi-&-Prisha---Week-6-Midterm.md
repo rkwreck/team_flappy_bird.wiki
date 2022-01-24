@@ -116,7 +116,7 @@
 
 ### Abstract Class, Abstract Method
 
-
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/Screen%20Shot%202022-01-24%20at%208.38.47%20AM.png?raw=true)
 
 ### Object superclass methods: toString(), compare(), clone() (Prisha)
 ![](https://github.com/rkwreck/team_flappy_bird/raw/master/Adi-PrishaMidtermImgs/String%20Comparison.jpg?raw=true)
