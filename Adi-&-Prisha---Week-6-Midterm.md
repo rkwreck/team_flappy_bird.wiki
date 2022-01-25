@@ -126,6 +126,7 @@
 
 ### Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
 
+![](https://www3.ntu.edu.sg/home/ehchua/programming/java/images/OOP_PolymorphismMonster.png)
 
 
 ### Polymorphism: any of overloading, overriding, late binding (Prisha)
