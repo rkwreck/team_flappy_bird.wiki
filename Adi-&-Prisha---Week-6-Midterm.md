@@ -77,11 +77,12 @@
 
 ### Accessor methods, relationship to getter
 
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/Screen%20Shot%202022-01-25%20at%208.02.51%20AM.png?raw=true)
 
 
 ### Mutator methods, relationship to setter, describe void return type
 
-
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/Screen%20Shot%202022-01-25%20at%208.05.15%20AM.png?raw=true)
 
 ### Static variables, Class variables 
 
