@@ -85,7 +85,7 @@
 
 ### Static variables, Class variables 
 
-
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/Screen%20Shot%202022-01-25%20at%207.55.43%20AM.png?raw=true)
 
 ### Static methods, Class methods (Prisha)
 ![](https://github.com/rkwreck/team_flappy_bird/raw/master/Adi-PrishaMidtermImgs/CreateClass.jpg?raw=true)
