@@ -57,7 +57,7 @@
 
 ### while loop versus do while loop
 
-
+![](https://howtoimages.webucator.com/1611.png)
 
 ### nested loops 
 ![](https://github.com/rkwreck/team_flappy_bird/blob/master/Adi-PrishaMidtermImgs/Screen%20Shot%202022-01-24%20at%208.53.25%20AM.png?raw=true)
