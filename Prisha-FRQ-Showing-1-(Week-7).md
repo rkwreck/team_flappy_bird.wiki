@@ -25,3 +25,6 @@
 
 # FRQ 6: Arrays
 
+- An array is an object that contains a set of values of a single data type. The length of the array is fixed
+- To create a new array, the format is: nameOfClass nameOfArray[] = new nameOfClass(); where parameters are inserted appropriately
+- An enhanced for loop is when the condition that's written inside the parentheses is stating that a variable is an element of an array, which is represented using a colon :
