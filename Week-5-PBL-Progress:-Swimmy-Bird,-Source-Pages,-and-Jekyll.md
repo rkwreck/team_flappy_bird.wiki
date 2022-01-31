@@ -30,6 +30,10 @@ We began working with Jekyll to customize our GitHub. The next step is to add ou
 
 ![](https://github.com/rkwreck/team_flappy_bird/blob/master/src/main/resources/static/images/jekyll_progress_tangible.png)
 
+Update: _January 30th, 2022_
+Though the theme was updated on January 18th, 2022, our license for our IDE (Intellij) was terminated so progress was paused. Now that our license has been refreshed, here is what the updated theme looks like:
+![](https://github.com/rkwreck/team_flappy_bird/blob/master/src/main/resources/static/images/updated_jekyll_page_tangible.png)
+
 ----------------------------------------------------------------------------------------------------------------------------------------------
 ## Physics Game Tangibles: Code 
 Currently, the backend code is complete and runs in IntelliJ's terminal. The next step is to connect it to the frontend code. Here are screenshots of some of the backend code:
