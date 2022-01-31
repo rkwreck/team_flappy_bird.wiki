@@ -26,10 +26,10 @@
 ---------------------------------------------------------------------------------------------------------------------------------
 ### FRQ 5 
 * The this keyword allows you to reference a variable from a private class and a parameter of the same name
-* The getter method can retrieve data that stores attributes
-* The setter method updates the value of an instance variable
+* The get method is an accessor method that allows you to retrieve data that is otherwise private. 
+* The set method is a mutator method that allows you to change or update the value of an instance variable.
 
 ---------------------------------------------------------------------------------------------------------------------------------
 ### FRQ 6
 * You can iterate through arrays using enhanced for loops
-* Use the built-in method .contains() to see if a string _contains_ another substring/sequence
+* Use the built-in method .contains() to see if a string contains another substring/sequence
