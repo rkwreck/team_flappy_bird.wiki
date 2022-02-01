@@ -17,7 +17,7 @@
 ---------------------------------------------------------------------------------------------------------------------------------
 ### FRQ 3 (Dinner and Draw Square. Dinner uses input.)
 * use conditionals (if, else if, else) to perform functions only in certain situations
-* use Scanner class (given in Java Library) to grab inputs from user
+* use Scanner class (given in Java Library) to grab inputs from user. Must import the java.util package to use this class.
 
 ---------------------------------------------------------------------------------------------------------------------------------
 ### FRQ 4 (Longest String)
