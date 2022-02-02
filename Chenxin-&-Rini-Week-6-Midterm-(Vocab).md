@@ -52,8 +52,10 @@ Truth Tables
 ## Advanced loops
 (for loop, enhanced for loop, while loop, do while loop, nested loops) 
 
+for each:
 ![image](https://user-images.githubusercontent.com/55467785/150444911-56208176-e761-4c91-8a09-9960ba4a807d.png)
 
+for & while:
 ![image](https://user-images.githubusercontent.com/55467785/150444957-fe14aacd-def1-4900-a6df-18a2404b3df9.png)
 
 Do-while loops are different from while loops because the condition is at the end of the loop
