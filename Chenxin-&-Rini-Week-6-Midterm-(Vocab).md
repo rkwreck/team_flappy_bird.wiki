@@ -15,7 +15,7 @@ Typecasting double to int truncates the double:  ---->![image](https://user-imag
 
 ![image](https://user-images.githubusercontent.com/55467785/150442681-3cddcae2-87a7-488e-8f0d-0337b05a0ec5.png)
 
-We can wrap primitive data types to use them in Arraylists
+Why wrap? --> We can wrap primitive data types to use them in Arraylists
 
 ## Concatenation
 
@@ -31,6 +31,8 @@ Can also concatenate strings with int
 
 ![image](https://user-images.githubusercontent.com/55467785/150443268-fd579c07-f856-41ef-b3de-80a881b9cbd3.png)
 
+Random usage: 
+
 ![image](https://user-images.githubusercontent.com/55467785/150443462-20b592fc-d025-4424-bc22-473f143f6a5d.png)
 
 ## Compound Booleans
@@ -38,9 +40,11 @@ Can also concatenate strings with int
 
 ![image](https://user-images.githubusercontent.com/55467785/150443660-41f1de3a-fc53-411e-b082-cf29ea909d15.png)
 
-De Morgan's Law: ----> ![image](https://user-images.githubusercontent.com/55467785/150443789-f3f3a43a-7848-4621-8fb4-0abebc747382.png)
+**De Morgan's Law:**
 
-Truth Tables
+![image](https://user-images.githubusercontent.com/55467785/150443789-f3f3a43a-7848-4621-8fb4-0abebc747382.png)
+
+**Truth Tables:**
 
 ![image](https://user-images.githubusercontent.com/55467785/150444037-12ade621-c1f9-4276-8af6-929abd000c0b.png) ![image](https://user-images.githubusercontent.com/55467785/150444004-d8bc187c-f83b-4662-b16a-b4c347aa0665.png)
 
