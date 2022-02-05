@@ -1,4 +1,4 @@
-[(Link to Replit)](https://replit.com/@PrishaMaiti/PrishasTests#Main.java)
+[Link to Replit](https://replit.com/@PrishaMaiti/PrishasTests#Main.java)
 # FRQ 2: Using Objects
 
 - Objects are instances of classes
