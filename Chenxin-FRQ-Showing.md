@@ -1,6 +1,6 @@
 **[Github Source for FRQs](https://github.com/chenxin-chex/FRQWork)**
 
-**[Video Explanation](https://loom.com/share/47d478f69da84dc88db90c9dabd0194c)**
+**[Video Explanation](https://www.loom.com/share/b3b4f75e21af4b679416851052fb010a)**
 
 ## FRQ 2: Strings using LightSequence [(Replit)](https://replit.com/@chenxinNi/FRQ2)
 * create object from class by using Class objectName = new Class(parameters)
@@ -45,3 +45,8 @@
 * Child classes can override parent class' methods with their own methods
 * Method toString() prints the object's attributes
 * Child class object can be assigned to parent class reference, but keeps its own methods (polymorphism)
+
+## FRQ 10 Recursion using GCF [(Replit)](https://replit.com/@chenxinNi/FRQ10#Main.java)
+* Recursive method calls itself at the end to loop
+* Contains base case/conditional that halts the loop
+* If the base case isn’t reached, loop repeats until CallStackOverflowException 
