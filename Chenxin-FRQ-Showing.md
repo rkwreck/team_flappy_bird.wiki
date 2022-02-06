@@ -1,6 +1,6 @@
 **[Github Source for FRQs](https://github.com/chenxin-chex/FRQWork)**
 
-**[Video Explanation](https://www.loom.com/share/b3b4f75e21af4b679416851052fb010a)**
+**[Video Explanation](https://www.loom.com/share/2c86243beaac49e68a91d1c8b46fbcad)**
 
 ## FRQ 2: Strings using LightSequence [(Replit)](https://replit.com/@chenxinNi/FRQ2)
 * create object from class by using Class objectName = new Class(parameters)
