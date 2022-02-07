@@ -20,8 +20,29 @@ After an FRQ completes its run, the menu will prompt you to choose another one. 
 ![](https://github.com/rkwreck/TPTFour/blob/master/src/complete_prompt_again%20tangible%20rini.png)
 
 --------------------------------------------------------------------------------------------------------------------------------------------
-4. These FRQS use input: FRQ2, FRQ3, FRQ4, FRQ5.
-INSERT INPUT IMAGES. FOUR IMAGES.
+4. These FRQS use input: FRQ2, FRQ3, FRQ4, FRQ5. Here are tangibles & examples of how the inputs look:
+
+FRQ2: Uses multiple inputs. All inputs are underlined.
+
+![](https://github.com/rkwreck/TPTFour/blob/master/src/unit%202%20frq%20inputs.png)
+
+FRQ3: Uses multiple inputs. Here is a tangible of each one, and the final output (aka a complete walkthrough).
+
+![](https://github.com/rkwreck/TPTFour/blob/master/src/FRQ%203%20input%20example%20pt%202.png)
+
+![](https://github.com/rkwreck/TPTFour/blob/master/src/FRQ%203%20input%20example.png)
+
+![](https://github.com/rkwreck/TPTFour/blob/master/src/frq%203%20using%20input%20tangible.png)
+
+
+FRQ4: Uses one input.
+
+![](https://github.com/rkwreck/TPTFour/blob/master/src/FRQ%204%20input%20example.png)
+
+FRQ5: Uses two inputs. This tangible also the final output.
+
+![](https://github.com/rkwreck/TPTFour/blob/master/src/frq%205%20input%20example.png)
+
 
 
 
