@@ -1,5 +1,6 @@
 My FRQs:  [All FRQS](https://replit.com/@Rini/FRQWork#Main.java)
-(Guide/Walkthrough of FRQs here: https://github.com/rkwreck/team_flappy_bird/wiki/Guide-&-Tangibles:-Rini-FRQ-Showing-2-(Week-8)
+
+Guide/Walkthrough of FRQs [here](https://github.com/rkwreck/team_flappy_bird/wiki/Guide-&-Tangibles:-Rini-FRQ-Showing-2-(Week-8)).
 
 ---------------------------------------------------------------------------------------------------------------------------------
 # Learnings from FRQS:
