@@ -36,15 +36,15 @@ Guide/Walkthrough of FRQs [here](https://github.com/rkwreck/team_flappy_bird/wik
 
 --------------------------------------------------------------------------------------------------------------------------------- 
 ### FRQ 8 2D Arrays
-* ArrayLists are dynamic, so size can change, but can't store primitives
-* Use .add() to add an object, use .remove() to remove an object from array
-
+* 2D arrays have 1D arrays as elements
+* Use nested for loops to iterate through 2D arrays
+* 2D arrays can either be column-major or row-major
 ---------------------------------------------------------------------------------------------------------------------------------
 ### FRQ 9 Inheritance
-* ArrayLists are dynamic, so size can change, but can't store primitives
-* Use .add() to add an object, use .remove() to remove an object from array
+* Child class extends parent class
+* super() calls the parent class's variables/methods/constructors
 
 ---------------------------------------------------------------------------------------------------------------------------------
 ### FRQ 10 Recursion
-* ArrayLists are dynamic, so size can change, but can't store primitives
-* Use .add() to add an object, use .remove() to remove an object from array
+* Recursion method calls itself at the end to loop itself
+* Base case terminates the loop. If base case isn't reached, the loop goes on forever until error
