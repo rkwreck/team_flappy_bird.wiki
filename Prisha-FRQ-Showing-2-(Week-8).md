@@ -14,3 +14,5 @@
 - When writing different code in a method that's inherited from the parent class, it is called overriding the method in the child class, which is an example of polymorphism
 
 # FRQ 10: Recursion
+- Recursion is the act of a method calling itself within the method
+- The end condition (called the base case) indicates when the recursive method should stop calling itself
