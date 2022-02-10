@@ -16,3 +16,8 @@ Week 9 and 10 - Create the Sokoban chemistry game: backend code, design levels, 
 Week 11 - Create CRUD database for game users using async Fetch
 
 ## Design Wireframe
+
+An example level:
+
+![image](https://user-images.githubusercontent.com/55467785/153450606-8ee44c9a-7cd9-4a59-bbce-fb74c0a3f03f.png)
+
