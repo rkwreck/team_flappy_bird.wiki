@@ -16,3 +16,19 @@ Week 11 - Backend, connect to frontend.
 
 ## Design Wireframe 
 I created a wireframe so I know what I'm coding for. Here's what it looks like: 
+
+Example of a Question: 
+
+![image](https://user-images.githubusercontent.com/89210546/153455687-7783ac5b-8ab9-455a-94de-fa64c8fd3973.png)
+
+When a user gets a question right:
+
+![image](https://user-images.githubusercontent.com/89210546/153455856-18bdb6f9-0b38-40f7-8dab-a4a7be18aced.png)
+
+When a user gets a question wrong:
+
+![image](https://user-images.githubusercontent.com/89210546/153455913-fc855823-5769-4592-8a48-344ab84c45d5.png)
+
+When the game has finished: 
+
+![image](https://user-images.githubusercontent.com/89210546/153455944-d87f6aa6-3dcc-4e2d-8ebf-1ffbf21ae727.png)
