@@ -34,3 +34,6 @@ When the game has finished:
 ![image](https://user-images.githubusercontent.com/89210546/153455944-d87f6aa6-3dcc-4e2d-8ebf-1ffbf21ae727.png)
 
 The "Keep on Learning" button directs to the source pages I've created. 
+
+----------------------------------------------------------------------------------------------------------------------------------------------
+## Question & Answer Ideas/Planning:
