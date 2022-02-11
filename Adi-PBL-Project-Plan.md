@@ -18,27 +18,3 @@
 ## Code Plan
 * **Weeks 9 & 10** - Model and Backend code, as well as Frontend code. Getting the styling working properly, and making sure backend is working as expected through debugging. 
 * **Week 11** - Working on the control, and making sure the backend and frontend are connected. Ensuring that the data passed through from the front end is properly received and dealt with in the backend, and making sure backend can pass through to frontend. 
-
-## Design Wireframe 
-I created a wireframe so I know what I'm coding for. Here's what it looks like: 
-
-Example of a Question: 
-
-![image](https://user-images.githubusercontent.com/89210546/153455687-7783ac5b-8ab9-455a-94de-fa64c8fd3973.png)
-
-When a user gets a question right:
-
-![image](https://user-images.githubusercontent.com/89210546/153455856-18bdb6f9-0b38-40f7-8dab-a4a7be18aced.png)
-
-When a user gets a question wrong:
-
-![image](https://user-images.githubusercontent.com/89210546/153455913-fc855823-5769-4592-8a48-344ab84c45d5.png)
-
-When the game has finished: 
-
-![image](https://user-images.githubusercontent.com/89210546/153455944-d87f6aa6-3dcc-4e2d-8ebf-1ffbf21ae727.png)
-
-The "Keep on Learning" button directs to the source pages I've created. 
-
-----------------------------------------------------------------------------------------------------------------------------------------------
-## Question & Answer Ideas/Planning:
