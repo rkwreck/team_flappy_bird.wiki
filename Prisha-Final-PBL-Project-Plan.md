@@ -1,4 +1,4 @@
-# Project Description
+## Project Description
 Physics Trivia is an educational trivia game about physics, specifically, the branch of mechanics. Players will click "Play Now!" and one question at a time will display on the screen for them. The quiz is a fixed set and order of multiple-choice questions, and their score is kept track of based on their keyboard input. Instructions will tell them to type in "a", "b", "c", or "d". Some of the questions only have two options: "a" and "b". When all 10 questions are answered, the player will be notified of the score they got out of 10.
 
 **Model:** The game has Java backend code that utilizes a for loop and if statements to keep track of the player's score based on a variable created of type Scanner called keyboardInput.
@@ -7,4 +7,7 @@ Physics Trivia is an educational trivia game about physics, specifically, the br
 
 **Control:** The game has its own controller called PhysicsTriviaController.java which connects the frontend with the backend by storing the quiz questions in an ArrayList and creating a String called physicsTrivia which has its own request parameters, as well as adding an attribute for model called "answer" (referring to the answer for each question) and returning the physicsTrivia.html page from the repository's games directory.
 
-# Code Plan
+## Code Plan
+Weeks 9 and 10: Have full frontend done for game page, both HTML and CSS/SCSS.
+
+Week 11: Make sure to get Bootstrap layouts, and scss files, and general frontend organization of the website up to date.
