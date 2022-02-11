@@ -11,3 +11,7 @@ Physics Trivia is an educational trivia game about physics, specifically, the br
 Weeks 9 and 10: Have full frontend (both HTML and CSS/SCSS) and controller work done for game page.
 
 Week 11: Make sure to have the game frontend follow the Bootstrap layouts, scss files, and general frontend organization of the website.
+
+## Design Wireframe
+Example of quiz question being displayed:
+![](https://raw.githubusercontent.com/rkwreck/team_flappy_bird/1e391cc52b7a80eeaddf86d9641a8a54e19a2efb/src/main/resources/static/images/physicsTrivia_wireframe.jpg)
