@@ -1,18 +1,23 @@
 ## Project Description
 
-**Purpose:** An educational science game based on the typical trivia/Kahoot-style game. Users will learn how to recognize medical emergencies  and help others in those situations. This goes along with the rest of our project's theme of producing video games that are targeted at high school students to teach them about important subjects that aren't usually taught at school. The game also connects with a source page of articles to read about the medical emergencies used in the game – this is our emphasis on education.
+**Purpose:** An educational science game based on the famous Wordle. It's addictive, and every time a user guesses a word, they'll be directed to some information about the word and science related to it. We'll have sources for the word as well. 
 
-**How to Play:** Questions are presented to the user with four answer options. They have to click on the right answer. If they do, they earn 100 coins. If they don't, they are told they are wrong and are presented the right answer. 
+**How to Play:** 
+* Each time, the user will enter in a letter. 
+* If the letter is the right letter in the same position, the box will be green. 
+* If the letter is in the word, but not in the right position, it will be yellow. 
+* If the letter is not in the word at all, it will be gray. 
+* The user gets 5 tries to guess the word, after which the attempts will be used up. 
 
-**Model:** Code for a trivia/Kahoot-style game.
+**Model:** Backend code matching the word to the user input. This is where the conditionals (checking the characters) will take place. 
 
-**View:** Display directions, game beneath, total score underneath (number of coins collected after game has been completed). 
+**View:** This is where the user will interact with the game, and will enter in responses. In return, this will display the answer, and color telling the user which letters are correct and not correct. 
 
-**Control:** Keeping track of the user's answer inputs + number of coins they've collected through right answers
+**Control:** Keeping track of the user's inputs and answers to the game, and passing the characters (data) that the user entered into the backend, where the characters will be checked. From there, the controller will take the data and return the data to the frontend through routing. 
 
 ## Code Plan
-Weeks 9 & 10 - Frontend. Need question text, answer buttons, and next button. Possibly image as well.
-Week 11 - Backend, connect to frontend. 
+* **Weeks 9 & 10** - Model and Backend code, as well as Frontend code. Getting the styling working properly, and making sure backend is working as expected through debugging. 
+* **Week 11** - Working on the control, and making sure the backend and frontend are connected. Ensuring that the data passed through from the front end is properly received and dealt with in the backend, and making sure backend can pass through to frontend. 
 
 ## Design Wireframe 
 I created a wireframe so I know what I'm coding for. Here's what it looks like: 
