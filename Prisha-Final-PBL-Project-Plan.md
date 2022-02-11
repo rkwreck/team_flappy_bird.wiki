@@ -8,6 +8,6 @@ Physics Trivia is an educational trivia game about physics, specifically, the br
 **Control:** The game has its own controller called PhysicsTriviaController.java which connects the frontend with the backend by storing the quiz questions in an ArrayList and creating a String called physicsTrivia which has its own request parameters, as well as adding an attribute for model called "answer" (referring to the answer for each question) and returning the physicsTrivia.html page from the repository's games directory.
 
 ## Code Plan
-Weeks 9 and 10: Have full frontend done for game page, both HTML and CSS/SCSS.
+Weeks 9 and 10: Have full frontend (both HTML and CSS/SCSS) and controller work done for game page.
 
-Week 11: Make sure to get Bootstrap layouts, and scss files, and general frontend organization of the website up to date.
+Week 11: Make sure to have the game frontend follow the Bootstrap layouts, scss files, and general frontend organization of the website.
