@@ -4,6 +4,8 @@ An educational chemistry game based on the same format as the common Sokoban gam
 * After the completion of a level, the game will explain the reaction that just occured (reactants = outputs)
 * Those who complete all of the levels will have their name entered into a database that is displayed below the game
 
+**[Video Explanation](https://www.loom.com/share/ce90a91f49b64675bb0dadb6714e2b08)**
+
 **Model:** Code for a Sokoban game, create a CRUD database
 
 **View:** Display the game, including its assets and transitions between levels, display leaderboard below game window
@@ -20,4 +22,5 @@ Week 11 - Create CRUD database for game users using async Fetch
 An example level:
 
 ![image](https://user-images.githubusercontent.com/55467785/153450606-8ee44c9a-7cd9-4a59-bbce-fb74c0a3f03f.png)
+
 
