@@ -39,3 +39,24 @@ The "Keep on Learning" button directs to the source pages I've created.
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
 ## Question & Answer Ideas/Planning:
+(Answer marked by an arrow) 
+
+![image](https://user-images.githubusercontent.com/89210546/153911587-6ca02ca2-ca0b-40fb-8224-70d5beb5615f.png)
+
+![image](https://user-images.githubusercontent.com/89210546/153911623-a2917bd6-dd5b-4c97-9bb8-d42fceab6a27.png)
+
+![image](https://user-images.githubusercontent.com/89210546/153911636-4b14253c-8089-4474-bfd1-83dd960b0eb5.png)
+
+![image](https://user-images.githubusercontent.com/89210546/153911676-37937c3d-1342-44a8-820d-37be536aaa29.png)
+
+![image](https://user-images.githubusercontent.com/89210546/153911694-143b730f-2972-4241-93e3-a064e848f259.png)
+
+![image](https://user-images.githubusercontent.com/89210546/153911715-7a8eb6ca-432e-4180-b7f1-ed73c2f82d4b.png)
+
+![image](https://user-images.githubusercontent.com/89210546/153911732-5b2f9cb7-cd0d-4135-8cb8-3f34fa8a4235.png)
+
+![image](https://user-images.githubusercontent.com/89210546/153911754-c5689a67-88aa-498d-98b7-26b04b49f90d.png)
+
+![image](https://user-images.githubusercontent.com/89210546/153911775-2b26782e-2386-48e6-9466-b36492302b87.png)
+
+![image](https://user-images.githubusercontent.com/89210546/153911781-ec11b7e6-5dcc-480c-8d4b-d024a4af9fb1.png)
