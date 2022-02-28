@@ -1,5 +1,7 @@
 One-minute video rundown of plan: [Link](https://www.loom.com/share/14cc96583f1f41db859dc3141cf52441)
 
+Two-minute video of runtime: [Link](https://www.loom.com/share/b9ccb2befb75487596695f26a901b1da)
+
 ## Project Description
 
 **Purpose:** An educational science game based on the typical trivia/Kahoot-style game. Users will learn how to recognize medical emergencies  and help others in those situations. This goes along with the rest of our project's theme of producing video games that are targeted at high school students to teach them about important subjects that aren't usually taught at school. The game also connects with a source page of articles to read about the medical emergencies used in the game – this is our emphasis on education.
