@@ -1,4 +1,4 @@
-One-minute video rundown: [Link](https://www.loom.com/share/14cc96583f1f41db859dc3141cf52441)
+One-minute video rundown of plan: [Link](https://www.loom.com/share/14cc96583f1f41db859dc3141cf52441)
 
 ## Project Description
 
