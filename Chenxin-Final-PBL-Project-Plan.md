@@ -1,26 +1,24 @@
 ## Project Description
-An educational chemistry game based on the same format as the common Sokoban game. This goes along with the rest of our project's theme of video games that are targeted at high school students to teach them about important subjects.
-* User will use arrow keys to move a scientist around their lab, pushing reactants into a specific area
-* After the completion of a level, the game will explain the reaction that just occured (reactants = outputs)
-* Those who complete all of the levels will have their name entered into a database that is displayed below the game
+An educational chemistry game based on the same format as the common Snake game. This goes along with the rest of our project's theme of video games that are targeted at high school students to teach them about important subjects.
+* User will use arrow keys to move a scientist around their lab, collecting reactants
+* After the completion of the level by collecting 13 reactants, the game will explain the reaction that just occured (reactants = outputs)
+* The game will display game over if the scientist collides with the wall or themself
 
-**[Video Explanation](https://www.loom.com/share/ce90a91f49b64675bb0dadb6714e2b08)**
+**Model:** Connects html to MainController.java file 
 
-**Model:** Code for a Sokoban game, create a CRUD database
-
-**View:** Display the game, including its assets and transitions between levels, display leaderboard below game window
+**View:** Display the game, including its assets and transitions between menu, game, settings, game over, or game win.
 
 **Control:** Recieve a user's name after they complete the game to update the database. Users may also perform CRUD operations on database
 
 ## Code Plan
-Week 9 and 10 - Create the Sokoban chemistry game: backend code, design levels, design game assets, write educational lessons between levels
+Week 9 - Create the basic Snake game with backend code, different menus and settings.
 
-Week 11 - Create CRUD database for game users using async Fetch
+Week 10 - Customize the snake game to be chemistry themed by designing game assets and planning the educational win menu.
+
+Week 11 - Have game running on the website
 
 ## Design Wireframe
 
-An example level:
+A screenshot of the end result:
 
-![image](https://user-images.githubusercontent.com/55467785/153450606-8ee44c9a-7cd9-4a59-bbce-fb74c0a3f03f.png)
-
-
+![image](https://user-images.githubusercontent.com/55467785/156110996-6f7d9863-384b-474e-86e3-a754231674e9.png)
