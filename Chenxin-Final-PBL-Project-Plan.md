@@ -4,6 +4,8 @@ An educational chemistry game based on the same format as the common Snake game.
 * After the completion of the level by collecting 13 reactants, the game will explain the reaction that just occured (reactants = outputs)
 * The game will display game over if the scientist collides with the wall or themself
 
+[Video Explanation](https://loom.com/share/67d55e6c30d74cdb97a2bccd3aa00b80)
+
 **Model:** Connects html to MainController.java file 
 
 **View:** Display the game, including its assets and transitions between menu, game, settings, game over, or game win.
