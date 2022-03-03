@@ -8,12 +8,13 @@
 * If the letter is in the word, but not in the right position, it will be yellow. 
 * If the letter is not in the word at all, it will be gray. 
 * The user gets 5 tries to guess the word, after which the attempts will be used up. 
+* The user can enter in their score on our database. 
 
-**Model:** Backend code matching the word to the user input. This is where the conditionals (checking the characters) will take place. 
+**Model:** Backend code which uses and runs the database. 
 
-**View:** This is where the user will interact with the game, and will enter in responses. In return, this will display the answer, and color telling the user which letters are correct and not correct. 
+**View:** This is where the user will interact with the game, and will enter in responses. In return, this will display the answer, and color telling the user which letters are correct and not correct. The user can see the database, and add and edit scores. Scores are hidden.
 
-**Control:** Keeping track of the user's inputs and answers to the game, and passing the characters (data) that the user entered into the backend, where the characters will be checked. From there, the controller will take the data and return the data to the frontend through routing. 
+**Control:** Keeping track of all of the user's scores and values. 
 
 ## Code Plan
 * **Weeks 9 & 10** - Model and Backend code, as well as Frontend code. Getting the styling working properly, and making sure backend is working as expected through debugging. 
