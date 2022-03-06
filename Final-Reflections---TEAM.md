@@ -1,6 +1,7 @@
 # Rini's Reflections
 
 # Chenxin's Reflections
+Tech can be used to enhance a person's educational experience, like how our team coded educational minigames to encourage interest in certain STEM subjects and to teach the user a little about these subjects. I created a chemistry-themed snake game, in which users controlled a scientist that collected reactants in the format of the traditional Snake game. During the N@tM, many people had fun playing this small minigame, and after they "won" the game by collecting enough reactants, they were able to learn about a specific chemical reaction that produced a cool explosion. In this way, my game was able to teach chemistry and make it appear intriguing. I use technology to enhance my own education since the internet allows for information to be just one search away. If I was curious or confused about a topic, I could get in-depth answers within seconds. I incorporated this feature of technology into the website by including a "Learn more" sources page, which had several links about chemistry so that users who wanted to continue to learn could educate themselves by looking at these links.
 
 # Adi's Reflections
 
